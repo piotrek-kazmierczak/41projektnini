@@ -1,0 +1,35 @@
+body{ 
+    background-color: aliceblue;
+}
+h1 {
+    color: #1e90ff;
+    text-align: center;
+    text-decoration: underline wavy red;
+}
+
+
+p {
+    color: rgb(50, 50, 50);
+    text-align: justify;
+    line-height: 1.6;
+}
+
+
+.p1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.p2 {
+    text-transform: capitalize;
+    word-spacing: 10px;
+}
+
+.p3 {
+    text-transform: none;
+}
+
+
+.box {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+}
